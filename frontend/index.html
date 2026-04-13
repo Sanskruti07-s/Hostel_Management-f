@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hostel Management System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div style="display:flex; justify-content:center; align-items:center; min-height:100vh;">
+        <div class="loader" id="loader"></div>
+    </div>
+    <script>
+        // Very simple redirect logic
+        document.addEventListener('DOMContentLoaded', () => {
+            const userRole = localStorage.getItem('role');
+            if (userRole === 'admin') {
+                window.location.href = 'admin.html';
+            } else if (userRole === 'student') {
+                window.location.href = 'student.html';
+            } else {
+                window.location.href = 'login.html';
+            }
+        });
+    </script>
+</body>
+</html>

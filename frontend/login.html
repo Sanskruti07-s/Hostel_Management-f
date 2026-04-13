@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - Hostel Management</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="login-body">
+    <div class="login-container">
+        <div class="card">
+            <h1 class="card-title">Welcome Back</h1>
+            <p style="text-align: center; color: var(--dark); margin-bottom: 2rem; font-weight: 500;">Sign in to access your dashboard</p>
+            
+            <form id="loginForm">
+                <div class="form-group">
+                    <label class="form-label" for="role">Select Role</label>
+                    <select class="form-select" id="role" required>
+                        <option value="student">Student</option>
+                        <option value="admin">Administrator</option>
+                    </select>
+                </div>
+                
+                <div class="form-group">
+                    <label class="form-label" id="usernameLabel" for="username">Student ID</label>
+                    <input type="text" class="form-input" id="username" placeholder="Enter your ID e.g., STU001" required>
+                </div>
+                
+                <div class="form-group">
+                    <label class="form-label" for="password">Password</label>
+                    <div class="password-wrapper">
+                        <input type="password" class="form-input" id="password" placeholder="Enter your password" required>
+                        <span class="password-toggle" onclick="togglePassword('password')">👁️</span>
+                    </div>
+                </div>
+                
+                <div id="loginError" style="color: var(--danger); font-size: 0.9rem; margin-bottom: 1rem; text-align: center; display: none;"></div>
+                
+                <button type="submit" class="btn btn-primary" id="loginBtn">Sign In</button>
+            </form>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
